@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fitness Tracker</string>
+    <string name="tab_training">Treino</string>
+    <string name="tab_diet">Dieta</string>
+    <string name="tab_dashboard">Evolução</string>
+    <string name="tab_profile">Perfil</string>
+    
+    <string name="profile_title">Perfil e Configurações</string>
+    <string name="language">Idioma</string>
+    <string name="english">Inglês</string>
+    <string name="portuguese">Português</string>
+    <string name="spanish">Espanhol</string>
+</resources>

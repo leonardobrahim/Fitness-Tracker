@@ -1,0 +1,6 @@
+{
+  "name": "Fitness Tracker",
+  "description": "A comprehensive fitness tracking app with training, diet, and dashboard modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
